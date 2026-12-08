@@ -56,6 +56,7 @@ const Contact = lazyWithReload(() => import("@/pages/Contact"));
 const TestExportIA = lazyWithReload(() => import("@/pages/TestExportIA"));
 const Sondage = lazyWithReload(() => import("@/pages/Sondage"));
 const Webinaire = lazyWithReload(() => import("@/pages/Webinaire"));
+const OrigineMaghreb = lazyWithReload(() => import("@/pages/OrigineMaghreb"));
 const AuditInterne = lazyWithReload(() => import("@/pages/Compliance"));
 const InternalResources = lazyWithReload(() => import("@/pages/InternalResources"));
 const ExportToFrance = lazyWithReload(() => import("@/pages/ExportToFrance"));
@@ -150,6 +151,7 @@ export default function App() {
                         <Route path="/test-export-ia" element={<TestExportIA />} />
                         <Route path="/sondage" element={<Sondage />} />
                         <Route path="/webinaire" element={<Webinaire />} />
+                        <Route path="/outils/origine-maghreb" element={<OrigineMaghreb />} />
                         <Route path="/test" element={<Navigate to="/test-export-ia" replace />} />
                         <Route path="/billing/success" element={<BillingSuccess />} />
                         <Route path="/export-to-france" element={<ExportToFrance />} />

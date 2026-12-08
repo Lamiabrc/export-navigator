@@ -94,6 +94,7 @@ export function PublicLayout({ children, hideBanner = false, hideFooter = false 
       { to: "/prospection", label: isFr ? "Prospection" : "Prospection" },
       { to: "/test-export-ia", label: isFr ? "Test IA & export (2 min)" : "AI & export test (2 min)" },
       { to: "/webinaire", label: isFr ? "Webinaire LinkedIn Live" : "LinkedIn Live webinar" },
+      { to: "/outils/origine-maghreb", label: isFr ? "Outil gratuit : origine Maghreb" : "Free tool: Maghreb origin rules" },
       { to: "/pricing", label: isFr ? "Atelier IA & Export" : "AI & Export workshop" },
       { to: "/about", label: isFr ? "À propos" : "About" },
       { to: "/contact?offer=atelier", label: isFr ? "Demander un devis" : "Request a quote" },
