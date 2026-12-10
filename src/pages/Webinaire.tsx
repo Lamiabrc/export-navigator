@@ -13,14 +13,14 @@ const RED = "#e2141e";
 const SHOW_COUNT_FROM = 10;
 
 // À renseigner dès que l'événement LinkedIn Live est créé (laisser vide sinon : le bouton est masqué).
-const LINKEDIN_EVENT_URL = "https://www.linkedin.com/events/7530640702569992192/";
+const LINKEDIN_EVENT_URL = "";
 
 const SESSION = {
   id: "export-ia-2026-12",
-  label: "Jeudi 10 décembre 2026",
+  label: "Mardi 22 décembre 2026",
   hours: "12 h 15 – 12 h 55",
-  startUtc: "20261210T111500Z",
-  endUtc: "20261210T115500Z",
+  startUtc: "20261222T111500Z",
+  endUtc: "20261222T115500Z",
 };
 const NEXT_SESSION = "jeudi 14 janvier 2027";
 
